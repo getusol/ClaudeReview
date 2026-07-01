@@ -1,0 +1,14 @@
+/*/
+!Example/
+
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.xlsx
+
+
+*.tmp
+*.log
+Review.code-workspace
